@@ -16,6 +16,7 @@ Pick any of 111 topics, read how it works, then run it on your own input and ste
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white)
 ![Runs in the browser](https://img.shields.io/badge/backend-none_needed-0d9488)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4F46E5)](LICENSE)
 
 <img src="docs/screenshots/expression-dark.png" alt="The expression workspace multiplying 12 by 3: the tree highlights its two operands, the working tray shows 12 × 3 = 36, and the steps rail explains the step." width="860">
 
@@ -321,7 +322,7 @@ Every planned topic is done. The next ideas are platform features:
 
 ## License
 
-This repository doesn't include a license yet, so all rights are reserved by default.
+Released under the [MIT License](LICENSE). © 2026 Muddasar Ali Ghafoor.
 
 ---
 
