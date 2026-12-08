@@ -5,3 +5,6 @@ out/
 .env*
 !.env.example
 tmp/
+.vercel/
+.DS_Store
+Thumbs.db

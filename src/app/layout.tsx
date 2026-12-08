@@ -6,7 +6,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: { default: 'DSA Visuals', template: '%s | DSA Visuals' },
-  description: 'Step through data structures and algorithms one operation at a time: expression evaluation, binary search trees, AVL rotations, and more.',
+  description: '111 data structures and algorithms topics, each with a guide and a step-by-step simulator: sorting, graphs, dynamic programming, trees, expressions, and more.',
 };
 
 // Runs before the first paint so a saved theme never flashes. Without a saved choice the CSS follows the system.
